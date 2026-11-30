@@ -43,9 +43,6 @@
 
 ### 01 / About me
 
-
-### 01 / About me
-
 I'm a **Frontend Developer** specializing in responsive web applications, modern interface engineering, and Shopify e-commerce experiences.
 
 My work combines clean frontend architecture, thoughtful UI design, and practical business requirements to create digital products that are reliable, accessible, and easy to use.
