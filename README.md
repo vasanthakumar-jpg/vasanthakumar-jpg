@@ -27,9 +27,9 @@
   <img src="https://img.shields.io/badge/VIEW%20PORTFOLIO-17263D?style=for-the-badge&logo=googlechrome&logoColor=E8C98C" alt="Portfolio">
 </a>
 &nbsp;
-<a href="https://www.linkedin.com/in/vasanthakumar-rajendran-83993422b/">
-  <img src="https://img.shields.io/badge/LINKEDIN-17263D?style=for-the-badge&logo=linkedin&logoColor=C9B6F2" alt="LinkedIn">
-</a>
+  <a href="https://www.linkedin.com/in/vasanthakumar-rajendran-83993422b/">
+    <img src="https://img.shields.io/badge/LINKEDIN-17263D?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn Profile" />
+  </a>
 &nbsp;
 <a href="https://www.pravokha.com/">
   <img src="https://img.shields.io/badge/PRAVOKHA-17263D?style=for-the-badge&logo=shopify&logoColor=E8C98C" alt="PRAVOKHA">
@@ -38,10 +38,6 @@
 <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=vasanthakumar141099%40gmail.com&amp;su=Project%20Inquiry%20from%20GitHub">
   <img src="https://img.shields.io/badge/EMAIL%20ME-17263D?style=for-the-badge&logo=gmail&logoColor=E8C98C" alt="Email">
 </a>
-
-<br><br>
-
-<sub>📍 Tiruppur, Tamil Nadu, India</sub>
 
 </div>
 
@@ -246,6 +242,7 @@ Explore my repositories, contributions, and ongoing development work.
 
 <br><br><br>
 
-<sub>Vasanthakumar Rajendran · Tiruppur, India</sub>
+<sub>Vasanthakumar Rajendran,</sub>
+<sub>📍 Tiruppur, Tamil Nadu, India</sub>
 
 </div>
