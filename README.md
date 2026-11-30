@@ -43,9 +43,8 @@
 
 ### 01 / About me
 
-<table>
-<tr>
-<td width="68%" valign="top">
+
+### 01 / About me
 
 I'm a **Frontend Developer** specializing in responsive web applications, modern interface engineering, and Shopify e-commerce experiences.
 
@@ -58,19 +57,6 @@ My work combines clean frontend architecture, thoughtful UI design, and practica
 **Interests** — Design systems, performance optimization, scalable commerce
 
 **Principle** — Useful first. Simple where possible. Carefully executed.
-
-</td>
-<td width="32%" align="center" valign="middle">
-
-<img src="./assets/portrait.gif" width="150" alt="Vasanthakumar Rajendran portrait">
-
-<br>
-
-<sub>Frontend · Shopify · UI Engineering</sub>
-
-</td>
-</tr>
-</table>
 
 <br>
 
