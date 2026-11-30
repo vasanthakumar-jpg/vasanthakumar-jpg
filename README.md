@@ -1,4 +1,6 @@
+
 <!-- GitHub profile README | Vasanthakumar Rajendran -->
+
 <div align="center">
 
 <img src="./assets/hero.gif" alt="Vasanthakumar Rajendran — Frontend and Shopify Developer" width="100%" />
@@ -9,9 +11,9 @@
 
 *I build clean, fast, and considered digital experiences.*
 
-<a href="https://vasanthakumar-jpg.github.io/Portfolio-experience/"><img src="https://img.shields.io/badge/PORTFOLIO-221B36?style=for-the-badge&logo=googlechrome&logoColor=E9C58B" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/vasanthakumar-rajendran-83993422b/"><img src="https://img.shields.io/badge/LINKEDIN-221B36?style=for-the-badge&logo=linkedin&logoColor=C8A2FF" alt="LinkedIn" /></a>
-<a href="mailto:vasanthakumar141099@gmail.com"><img src="https://img.shields.io/badge/EMAIL-221B36?style=for-the-badge&logo=gmail&logoColor=E9C58B" alt="Email" /></a>
+<a href="https://vasanthakumar-jpg.github.io/Portfolio-experience/"><img src="https://img.shields.io/badge/PORTFOLIO-221B36?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=E9C58B" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/vasanthakumar-rajendran-83993422b/"><img src="https://img.shields.io/badge/LINKEDIN-221B36?style=for-the-badge&amp;logo=linkedin&amp;logoColor=C8A2FF" alt="LinkedIn" /></a>
+<a href="mailto:vasanthakumar141099@gmail.com?subject=Project%20Inquiry%20from%20GitHub&amp;body=Hi%20Vasanthakumar%2C%0A%0AI%20visited%20your%20GitHub%20profile%20and%20would%20like%20to%20connect.%0A%0A"><img src="https://img.shields.io/badge/EMAIL-221B36?style=for-the-badge&amp;logo=gmail&amp;logoColor=E9C58B" alt="Email Vasanthakumar" /></a>
 
 </div>
 
@@ -42,9 +44,9 @@ I'm a frontend developer based in **Tiruppur, Tamil Nadu**, working at the inter
 
 <br /><br />
 
-<a href="https://www.shopify.com/"><img src="https://img.shields.io/badge/Shopify-191626?style=for-the-badge&logo=shopify&logoColor=95BF47" alt="Shopify" /></a>
-<img src="https://img.shields.io/badge/Liquid-191626?style=for-the-badge&logo=shopify&logoColor=C8A2FF" alt="Shopify Liquid" />
-<img src="https://img.shields.io/badge/Theme%20Development-191626?style=for-the-badge&logo=shopify&logoColor=E9C58B" alt="Shopify theme development" />
+<a href="https://www.shopify.com/"><img src="https://img.shields.io/badge/Shopify-191626?style=for-the-badge&amp;logo=shopify&amp;logoColor=95BF47" alt="Shopify" /></a>
+<img src="https://img.shields.io/badge/Liquid-191626?style=for-the-badge&amp;logo=shopify&amp;logoColor=C8A2FF" alt="Shopify Liquid" />
+<img src="https://img.shields.io/badge/Theme%20Development-191626?style=for-the-badge&amp;logo=shopify&amp;logoColor=E9C58B" alt="Shopify theme development" />
 
 </div>
 
@@ -71,11 +73,15 @@ React interfaces, reusable components, API integrations, and UI improvements.
 *2024*  
 Responsive React UI development and mobile-first layouts.
 
-### 05 — GitHub activity
+### 05 — GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vasanthakumar-jpg&bg_color=151321&color=D9CBEA&line=BA96F2&point=E9C58B&area=true&area_color=3C2C59&hide_border=true" alt="GitHub activity graph" width="100%" />
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=vasanthakumar-jpg&amp;theme=github-compact&amp;hide_border=true"
+  alt="Vasanthakumar GitHub Activity"
+  width="100%"
+/>
 
 </div>
 
@@ -87,7 +93,9 @@ Responsive React UI development and mobile-first layouts.
 
 *Let's create thoughtful frontend experiences and practical commerce solutions.*
 
-[**Get in touch**](mailto:vasanthakumar141099@gmail.com) · [**Explore my work**](https://vasanthakumar-jpg.github.io/Portfolio-experience/)
+<a href="mailto:vasanthakumar141099@gmail.com?subject=Project%20Inquiry%20from%20GitHub&amp;body=Hi%20Vasanthakumar%2C%0A%0AI%20visited%20your%20GitHub%20profile%20and%20would%20like%20to%20connect.%0A%0A"><strong>Get in touch</strong></a> · <a href="https://vasanthakumar-jpg.github.io/Portfolio-experience/"><strong>Explore my work</strong></a>
+
+<br />
 
 <sub>Tiruppur, India · Vasanthakumar Rajendran</sub>
 
