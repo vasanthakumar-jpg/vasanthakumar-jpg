@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="./assets/hero.gif" alt="Vasanthakumar Rajendran — Frontend and Shopify Developer" width="100%" />
+<img src="./assets/hero.gif" alt="Vasanthakumar Rajendran — Frontend Developer, Shopify Specialist and Founder of PRAVOKHA" width="100%" />
 
 <br>
 
@@ -12,10 +12,14 @@
 <h2>Interfaces with purpose. Commerce built to perform.</h2>
 
 <p>
-  <strong>Frontend Developer &nbsp;·&nbsp; React &nbsp;·&nbsp; Shopify &nbsp;·&nbsp; E-commerce</strong>
+  <strong>Frontend Developer &nbsp;·&nbsp; Shopify Specialist &nbsp;·&nbsp; Founder of PRAVOKHA</strong>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=DM+Sans&weight=500&size=17&duration=3600&pause=1400&color=C9A86A&center=true&vCenter=true&width=650&height=35&lines=Thoughtful+frontend+engineering;Shopify+storefronts+with+attention+to+detail;From+concept+to+usable+digital+products" alt="Professional introduction" />
+<p>
+  Building thoughtful digital experiences, scalable storefronts, and independent brands.
+</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=DM+Sans&weight=500&size=17&duration=3600&pause=1400&color=C9A86A&center=true&vCenter=true&width=650&height=35&lines=Thoughtful+frontend+engineering;Shopify+storefronts+with+attention+to+detail;Founder+and+Developer+of+PRAVOKHA;From+concept+to+usable+digital+products" alt="Professional introduction" />
 
 <br><br>
 
@@ -25,6 +29,10 @@
 &nbsp;
 <a href="https://www.linkedin.com/in/vasanthakumar-rajendran-83993422b/">
   <img src="https://img.shields.io/badge/LINKEDIN-17263D?style=for-the-badge&logo=linkedin&logoColor=C9B6F2" alt="LinkedIn">
+</a>
+&nbsp;
+<a href="https://www.pravokha.com/">
+  <img src="https://img.shields.io/badge/PRAVOKHA-17263D?style=for-the-badge&logo=shopify&logoColor=E8C98C" alt="PRAVOKHA">
 </a>
 &nbsp;
 <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=vasanthakumar141099%40gmail.com&amp;su=Project%20Inquiry%20from%20GitHub">
@@ -43,17 +51,20 @@
 
 ### 01 / About me
 
-I'm a **Frontend Developer** specializing in responsive web applications, modern interface engineering, and Shopify e-commerce experiences.
+I'm a **Frontend Developer, Shopify Specialist, and Founder of PRAVOKHA**, working at the intersection of web engineering, interface design, and e-commerce.
 
-My work combines clean frontend architecture, thoughtful UI design, and practical business requirements to create digital products that are reliable, accessible, and easy to use.
+I specialize in developing responsive React applications, customizing Shopify storefronts, and transforming business requirements into intuitive digital experiences.
 
-**Currently** — Web Developer & E-commerce Executive at Walrus – Yes India Can
+Beyond frontend development, I'm building **PRAVOKHA**, an independent streetwear brand focused on curated apparel, original branding, and customer-focused online shopping experiences.
 
-**Specialties** — React, JavaScript, Shopify Liquid, responsive UI
+My approach combines technical execution, visual design, and an entrepreneurial understanding of digital commerce.
 
-**Interests** — Design systems, performance optimization, scalable commerce
-
-**Principle** — Useful first. Simple where possible. Carefully executed.
+- **Currently** — Web Developer & E-commerce Executive at Walrus – Yes India Can
+- **Entrepreneurship** — Founder & Developer of PRAVOKHA
+- **Technical expertise** — React, JavaScript, TypeScript, Shopify Liquid, responsive UI
+- **Focus areas** — Frontend engineering, Shopify development, UI/UX, e-commerce
+- **Interests** — Design systems, performance optimization, scalable commerce
+- **Principle** — Useful first. Simple where possible. Carefully executed.
 
 <br>
 
@@ -68,7 +79,9 @@ My work combines clean frontend architecture, thoughtful UI design, and practica
 
 <tr>
 <td valign="top"><b>Developer Portfolio</b></td>
-<td valign="top">Personal frontend portfolio showcasing selected projects, professional experience, and technical capabilities.</td>
+<td valign="top">
+Personal frontend portfolio showcasing selected projects, professional experience, and technical capabilities.
+</td>
 <td align="center" valign="top">
 <a href="https://vasanthakumar-jpg.github.io/Portfolio-experience/">Live site</a><br>
 <a href="https://github.com/vasanthakumar-jpg/Portfolio-experience">Source code</a>
@@ -76,17 +89,24 @@ My work combines clean frontend architecture, thoughtful UI design, and practica
 </tr>
 
 <tr>
-<td valign="top"><b>PRAVOKHA</b></td>
-<td valign="top">E-commerce storefront with responsive product discovery and customer-focused shopping experiences.</td>
+<td valign="top">
+<b>PRAVOKHA</b><br>
+<sub>Founder-led venture</sub>
+</td>
+<td valign="top">
+Independent streetwear brand with a focus on curated apparel, brand identity, responsive e-commerce storefronts, and product discovery.
+</td>
 <td align="center" valign="top">
-<a href="https://pravokha.com">Live site</a><br>
+<a href="https://www.pravokha.com/">Live site</a><br>
 <a href="https://github.com/vasanthakumar-jpg/Pravokha">Source code</a>
 </td>
 </tr>
 
 <tr>
 <td valign="top"><b>Walrus – Yes India Can</b></td>
-<td valign="top">Shopify storefront development, theme customization, product management, and technical SEO.</td>
+<td valign="top">
+Shopify storefront development, theme customization, product management, and technical SEO for a textile wholesale business.
+</td>
 <td align="center" valign="top">
 <a href="https://www.yesindiacan.in/">Visit website</a>
 </td>
@@ -157,11 +177,11 @@ Shopify storefront implementation, theme customization, product operations, and 
 </tr>
 
 <tr>
-<td valign="top"><b>2025 – 2026</b></td>
+<td valign="top"><b>2025 – Present</b></td>
 <td valign="top">
 <b>Founder & Developer</b><br>
-PRAVOKHA<br>
-E-commerce development focused on storefronts and multi-role workflows.
+<a href="https://www.pravokha.com/"><b>PRAVOKHA</b></a><br>
+Building an independent streetwear brand, overseeing its digital presence, storefront development, branding, and e-commerce experience.
 </td>
 </tr>
 
